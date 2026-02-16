@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atal Tinkering Lab | Ronak Patil</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f2f6fc;
+color:#222;
+}
+
+header{
+background:linear-gradient(135deg,#1e3c72,#2a5298);
+color:white;
+padding:70px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:42px;
+}
+
+header p{
+margin-top:10px;
+font-size:16px;
+}
+
+nav{
+background:#111;
+padding:12px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-size:14px;
+}
+
+nav a:hover{
+color:#00d4ff;
+}
+
+section{
+padding:60px 10%;
+}
+
+.section-title{
+font-size:30px;
+margin-bottom:20px;
+border-left:6px solid #2a5298;
+padding-left:12px;
+}
+
+.card{
+background:white;
+padding:25px;
+margin-bottom:30px;
+border-radius:10px;
+box-shadow:0 6px 15px rgba(0,0,0,0.08);
+}
+
+.card img{
+width:100%;
+border-radius:8px;
+margin-top:15px;
+}
+
+ul{
+padding-left:20px;
+margin-top:10px;
+}
+
+button{
+padding:12px 25px;
+background:#2a5298;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+font-weight:600;
+transition:0.3s;
+}
+
+button:hover{
+background:#1e3c72;
+}
+
+#achievements{
+display:none;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Atal Tinkering Lab (ATL)</h1>
+<h3>Author: Ronak Patil</h3>
+<p>Innovate • Create • Inspire</p>
+</header>
+
+<nav>
+<a href="#introduction">Introduction</a>
+<a href="#activities">Activities</a>
+<a href="#projects">Projects</a>
+<a href="#moto">Motto</a>
+<a href="#location">Location</a>
+</nav>
+
+<section id="introduction">
+<h2 class="section-title">1. Introduction</h2>
+<div class="card">
+<p>
+In an Atal Tinkering Lab (ATL), students engage in hands-on DIY activities to foster curiosity, creativity and innovation. 
+The lab is established under Atal Innovation Mission (AIM), NITI Aayog, Government of India, bridging theory with practical learning and equipping students with 21st-century skills.
+</p>
+<img src="https://images.unsplash.com/photo-1581091870627-3c6c6e37f6f1">
+</div>
+</section>
+
+<section id="activities">
+<h2 class="section-title">2. Key Activities & Focus Areas</h2>
+<div class="card">
+<ul>
+<li><b>Design & Prototype:</b> Build working models.</li>
+<li><b>Advanced Tools:</b> 3D printers, robotics kits, Arduino, sensors.</li>
+<li><b>Problem Solving:</b> Smart irrigation, air monitoring systems.</li>
+<li><b>Mentorship:</b> Mentors of Change initiative.</li>
+<li><b>Competitions:</b> ATL Marathon & hackathons.</li>
+</ul>
+<img src="https://images.unsplash.com/photo-1581093588401-22c3c07d89b8">
+</div>
+</section>
+
+<section id="projects">
+<h2 class="section-title">ATL Lab Projects</h2>
+<div class="card">
+<ul>
+<li>Smart Irrigation System</li>
+<li>Obstacle-Avoiding Robot</li>
+<li>Fire Detection System</li>
+<li>Hologram Technology</li>
+</ul>
+<img src="https://images.unsplash.com/photo-1581092334247-2c4b5f6e1a2a">
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Our Achievements</h2>
+<div class="card" style="text-align:center;">
+<button onclick="showAchievements()">Click to View Our Achievements</button>
+</div>
+</section>
+
+<section id="achievements">
+<div class="card">
+<h3>Visit of C.M. Devendra Fadnavis</h3>
+<img src="https://images.unsplash.com/photo-1573164574397-7f8c9c62c2b8">
+</div>
+
+<div class="card">
+<h3>Visit of Guests from Japan</h3>
+<img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b">
+</div>
+
+<div class="card">
+<h3>National Level Representation (Avishkaar League)</h3>
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+</div>
+
+<div class="card">
+<h3>Participation in Viksit Bharat Buildathon</h3>
+<img src="https://images.unsplash.com/photo-1588072432836-e10032774350">
+</div>
+</section>
+
+<section id="moto">
+<h2 class="section-title">Motto of ATL Lab</h2>
+<div class="card">
+<ul>
+<li><b>Innovate</b> – Encourage new ideas.</li>
+<li><b>Create</b> – Foster creativity.</li>
+<li><b>Inspire</b> – Motivate young minds.</li>
+<li><b>Promote Science</b> – Scientific thinking.</li>
+<li><b>Future Entrepreneurs</b> – Prepare next-generation leaders.</li>
+</ul>
+</div>
+</section>
+
+<!-- ✅ LOCATION SECTION ADDED AT THE END -->
+<section id="location">
+<h2 class="section-title">Location</h2>
+<div class="card">
+<p><b>M. R. Patel Mula-Mulinchi Sainiki Shala</b></p>
+</div>
+</section>
+
+<footer>
+Thank You | © 2026 Ronak Patil
+</footer>
+
+<script>
+function showAchievements(){
+document.getElementById("achievements").style.display="block";
+window.location.href="#achievements";
+}
+</script>
+
+</body>
+</html>
+
